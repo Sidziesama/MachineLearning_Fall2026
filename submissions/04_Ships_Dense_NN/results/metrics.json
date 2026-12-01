@@ -1,0 +1,14 @@
+{
+  "lr_train_acc": 1.0,
+  "lr_val_acc": 0.855,
+  "L0_train_acc": 0.9553125,
+  "L0_val_acc": 0.875,
+  "best_L": 1,
+  "best_width": 16,
+  "selected_val_acc": 0.9675,
+  "test_acc": 0.9625,
+  "lr_test_acc": 0.855,
+  "torch_version": "2.14.1",
+  "seed": 0,
+  "epochs": 30
+}

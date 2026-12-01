@@ -1,0 +1,95 @@
+{
+  "selected": "CNN",
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "train_end": "2018-12-31",
+  "val_start": "2019-03-01",
+  "val_end": "2023-11-01",
+  "selection": "minimum three-seed ensemble validation MSE; ablation diagnostic only",
+  "refit": false,
+  "max_lookback": 40,
+  "checkpoint_sha256": "b2b00506b0be24c2ed5d5f990dcb830209fd88d22652fdbc3b1520489217bd1c",
+  "experiments": [
+    {
+      "kind": "RNN",
+      "seed": 7,
+      "selected_epoch": 35,
+      "epochs_run": 40,
+      "parameters": 433,
+      "validation_mse": 0.0004173954110320422
+    },
+    {
+      "kind": "RNN",
+      "seed": 17,
+      "selected_epoch": 6,
+      "epochs_run": 14,
+      "parameters": 433,
+      "validation_mse": 0.00041885543746249346
+    },
+    {
+      "kind": "RNN",
+      "seed": 27,
+      "selected_epoch": 16,
+      "epochs_run": 24,
+      "parameters": 433,
+      "validation_mse": 0.00041769218367542697
+    },
+    {
+      "kind": "GRU",
+      "seed": 7,
+      "selected_epoch": 12,
+      "epochs_run": 20,
+      "parameters": 1265,
+      "validation_mse": 0.00041775030150497386
+    },
+    {
+      "kind": "GRU",
+      "seed": 17,
+      "selected_epoch": 16,
+      "epochs_run": 24,
+      "parameters": 1265,
+      "validation_mse": 0.00041824932237916686
+    },
+    {
+      "kind": "GRU",
+      "seed": 27,
+      "selected_epoch": 12,
+      "epochs_run": 20,
+      "parameters": 1265,
+      "validation_mse": 0.00041733466273084156
+    },
+    {
+      "kind": "CNN",
+      "seed": 7,
+      "selected_epoch": 9,
+      "epochs_run": 17,
+      "parameters": 1201,
+      "validation_mse": 0.0004159539246044008
+    },
+    {
+      "kind": "CNN",
+      "seed": 17,
+      "selected_epoch": 6,
+      "epochs_run": 14,
+      "parameters": 1201,
+      "validation_mse": 0.00041957317294459226
+    },
+    {
+      "kind": "CNN",
+      "seed": 27,
+      "selected_epoch": 10,
+      "epochs_run": 18,
+      "parameters": 1201,
+      "validation_mse": 0.00041628633061996986
+    }
+  ],
+  "ensemble_validation": {
+    "RNN": 0.0004173517529222116,
+    "GRU": 0.00041764532917608685,
+    "CNN": 0.00041663009125439724
+  },
+  "context_ablation_delta": 8.040185534205613e-07
+}

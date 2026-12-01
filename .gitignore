@@ -1,0 +1,10 @@
+# Large data that is not stored in this repository (see each folder's README)
+shipsnet.json
+**/Data/shipsnet.json
+# Python / Jupyter / OS clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+*.zip
+cnn_results*.csv
